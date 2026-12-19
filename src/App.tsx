@@ -157,15 +157,11 @@ export default function App() {
                   >
                     A toolkit for{' '}
                     <span className="text-teal">
-                      Grade 8 math Teachers, Coaches and PD facilitators
+                      Grade 8 Math Teachers, Coaches and PD Facilitators
                     </span>
                   </h1>
                   <p className="mt-5 max-w-[540px] text-base leading-[1.68] text-copy text-justify sm:text-[17px]">
-                    This toolkit helps you work with Florida’s B.E.S.T. math
-                    standards in the classroom. You can unpack what a benchmark
-                    asks of students, find and address common misconceptions,
-                    build scaffolds (with AI if you choose), and reflect on your
-                    own goals.
+                    This toolkit helps you work with Florida’s B.E.S.T. mathematics standards in the classroom. Explore what each benchmark asks of students, identify common misconceptions, develop instructional scaffolds, and use AI tools when they support your teaching goals.
                   </p>
                   <div className="mt-7 flex flex-wrap gap-3">
                     <button
