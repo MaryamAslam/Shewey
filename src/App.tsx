@@ -157,7 +157,7 @@ export default function App() {
                   >
                     A toolkit for{' '}
                     <span className="text-teal">
-                      Grade 8 math teachers, coaches and PD facilitators
+                      Grade 8 math Teachers, Coaches and PD facilitators
                     </span>
                   </h1>
                   <p className="mt-5 max-w-[540px] text-base leading-[1.68] text-copy sm:text-[17px]">
