@@ -160,7 +160,7 @@ export default function App() {
                       Grade 8 math Teachers, Coaches and PD facilitators
                     </span>
                   </h1>
-                  <p className="mt-5 max-w-[540px] text-base leading-[1.68] text-copy sm:text-[17px]">
+                  <p className="mt-5 max-w-[540px] text-base leading-[1.68] text-copy text-justify sm:text-[17px]">
                     This toolkit helps you work with Florida’s B.E.S.T. math
                     standards in the classroom. You can unpack what a benchmark
                     asks of students, find and address common misconceptions,
