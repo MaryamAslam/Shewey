@@ -6,7 +6,7 @@ export function runPageController(pageId) {
 /* =========================================================================
    standards-hub.js -- The Standards Hub (standards-hub.html)
    Two jobs:
-     1. The unpacking lab: eight priority benchmarks unpacked to the level a
+     1. The unpacking lab: Eight priority benchmarks unpacked to the level a
         lesson plan needs (demand, limits, depth, vertical chain, evidence,
         task shape, sample items with what to listen for, linked errors).
      2. The strand index: every benchmark, grouped, linked into the Explorer.
