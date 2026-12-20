@@ -139,3 +139,7 @@
     }
   }
 }
+p {
+  text-align: justify !important;
+  text-justify: inter-word;
+}
