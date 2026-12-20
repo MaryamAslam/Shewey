@@ -176,14 +176,14 @@ export default function App() {
                       className={`${secondary} cursor-pointer`}
                       onClick={() => navigate('scaffolds', '', 'workbench')}
                     >
-                      Build a scaffold <Arrow diagonal />
+                      Create an instructional scaffold <Arrow diagonal />
                     </button>
                     <button
                       type="button"
                       className={`${ghost} cursor-pointer`}
                       onClick={() => navigate('pathway')}
                     >
-                      Start the PD pathway
+                      Explore the PD pathway
                     </button>
                   </div>
                 </div>

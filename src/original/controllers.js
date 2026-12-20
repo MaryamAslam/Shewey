@@ -83,7 +83,7 @@ export function runPageController(pageId) {
         "<dt>Calculator</dt><dd>Grade 8 provides a scientific online calculator; the blueprint reports calculator use by reporting category, not by benchmark.</dd></dl>" +
         '<div class="btn-row">' +
         '<a class="btn btn--sm" href="standards.html?std=' + u.code + '">Full benchmark record</a>' +
-        '<a class="btn btn--sm btn--ghost" href="scaffolds.html?std=' + u.code + '#workbench">Build a scaffold</a>' +
+        '<a class="btn btn--sm btn--ghost" href="scaffolds.html?std=' + u.code + '#workbench">Create an instructional scaffold</a>' +
         '<a class="btn btn--sm btn--ghost" href="ai-studio.html?std=' + u.code + '#studio">Open in Prompt Studio</a>' +
         "</div>";
 
@@ -206,7 +206,7 @@ export function runPageController(pageId) {
       '<div class="callout callout--do"><span class="callout-title">60-second probe</span><p style="margin:0">' + s.probe + "</p></div>" +
       (mis ? '<h3 style="font-size:1.05rem">Misconceptions that block this benchmark</h3><ul class="small">' + mis + "</ul>" : "") +
       '<div class="btn-row" style="margin-top:18px">' +
-      '<a class="btn btn--sm" href="scaffolds.html?std=' + s.code + '#workbench">Build a scaffold</a>' +
+      '<a class="btn btn--sm" href="scaffolds.html?std=' + s.code + '#workbench">Create an instructional scaffold</a>' +
       '<a class="btn btn--sm btn--ghost" href="ai-studio.html?std=' + s.code + '#studio">Open in Prompt Studio</a>' +
       "</div>";
     var btns = listEl.querySelectorAll(".std-row");
