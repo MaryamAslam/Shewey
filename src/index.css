@@ -143,3 +143,16 @@ p {
   text-align: justify !important;
   text-justify: inter-word;
 }
+.purpose-card.green-card {
+  background-color: #e7f1e9;
+  border: 1px solid #c6ded0;
+}
+
+.purpose-card.purple-card {
+  background-color: #f0eaf5;
+  border: 1px solid #ded1e9;
+}
+.purpose-card.yellow-card {
+  background-color: #f7f0df;
+  border: 1px solid #e8d9b8;
+}
